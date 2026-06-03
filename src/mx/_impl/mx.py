@@ -218,6 +218,7 @@ __all__ = [
     "get_jdk_option",
     "DEFAULT_JDK_TAG",
     "get_jdk",
+    "jdk_module_patches",
     "is_interactive",
     "is_quiet",
     "find_classpath_arg",
